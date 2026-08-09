@@ -1,16 +1,16 @@
-## Hi there 👋
-🎓 Cybersecurity Student
-👩‍💻 About Me
+##                                                                                          🛡️ Hashini De Silva
+Cybersecurity Student
 
-I'm a cybersecurity student interested in ethical hacking, digital forensics, and cybersecurity investigations. I enjoy learning through hands-on labs, CTFs, and practical projects.
 
-🔐 Interested in Cybersecurity & Ethical Hacking
-🕵️ Exploring Digital Forensics
-💻 Learning Python, C#, Java, SQL & Web Technologies
-🐧 Working with Linux and Kali Linux
-🧪 Practicing through CTFs and security labs
-📚 Always learning something new in cybersecurity
-🛠️ Skills & Technologies
+I'm a cybersecurity undergraduate at APIIT, drawn to the investigative side of security — digital forensics, incident analysis, and figuring out how systems break. I learn by doing: CTFs, labs, and projects I can actually point to, not just theory.
+
+Interested in Cybersecurity & Ethical Hacking
+Exploring Digital Forensics
+Learning Python, C#, Java, SQL & Web Technologies
+Working with Linux and Kali Linux
+Practicing through CTFs and security labs
+Always learning something new in cybersecurity
+Skills & Technologies
 
 Programming
 
@@ -40,8 +40,6 @@ Git & GitHub
 🚀 Projects
 
 
-🌐 Connect With Me
-💼 LinkedIn:  https://www.linkedin.com/in/hashini-de-silva-89a312316?utm_source=share_via&utm_content=profile&utm_medium=member_ios
 
 
 <!--
