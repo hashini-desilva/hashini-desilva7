@@ -23,14 +23,10 @@ Always learning something new in cybersecurity
 | Fortinet NSE 1 – Certified Associate | Fortinet |
 
 ## 🏅 My Badges
-
-<p align="center">
+<p align="left">
   <img src="https://github.com/user-attachments/assets/052c230e-87bb-45a6-9497-8c5213f154bf" width="120" height="120" alt="OPSWAT ICIP">
-
   <img src="https://github.com/user-attachments/assets/c1e2cadc-e198-4d9d-a368-2e684f35a298" width="120" height="120" alt="Fortinet NSE 2">
-
   <img src="https://github.com/user-attachments/assets/029ec601-0c68-4f14-a0e4-7876c64f112d" width="120" height="120" alt="Fortinet NSE 1">
-
   <img src="https://github.com/user-attachments/assets/7dfa8805-5d85-42ea-b1e0-fe546a9a6874" width="120" height="120" alt="Ethical Hacker">
 </p>
 
